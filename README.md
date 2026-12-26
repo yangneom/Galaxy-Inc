@@ -2,8 +2,6 @@
 
 Galaxy Inc. is a desktop app that brings inventory, sales, customer orders, bookings, employee records and payroll into one place.
 
-> **About this project:** This is a rebuilt portfolio demonstration of an earlier Java and JavaFX project whose source code was lost. Its features were chosen during the rebuild and may not match the original. It was built with AI assistance, and all data is made up.
-
 <p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
 ## Features
@@ -84,9 +82,4 @@ src/test/java/        rule and database tests
 database/             schema and sample data
 ```
 
-## Limitations
 
-- This is a demonstration, not a production system.
-- The desktop app connects straight to the database, so anyone with `db.properties` could bypass its role checks. A real deployment would put a server in between.
-- Payroll uses a simple formula and does not compute government contributions or tax.
-- There are no online payments, password reset or receipts.
