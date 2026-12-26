@@ -1,0 +1,4 @@
+# Copy to db.properties (ignored by Git) and enter your own details.
+url=jdbc:mysql://127.0.0.1:3306/galaxyinc
+user=galaxyinc
+password=
